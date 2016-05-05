@@ -1,4 +1,4 @@
-I made 3 experiments
+I conducted 3 experiments
 * Superposition
 * Entangled states
 * Full entangled 5 qbits

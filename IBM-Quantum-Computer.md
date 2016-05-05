@@ -12,5 +12,10 @@ Examples of my code for the simulator.
 * Entangled states
 * Full entangled 5 qbits
 
+## Simple superposition
+
+The code in graphical environment 
+
+
 
 

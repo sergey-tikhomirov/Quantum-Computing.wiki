@@ -58,5 +58,5 @@ The code implementing entanglement of all qbits is an extension of the previous 
 
 ![](https://github.com/sergey-tikhomirov/Quantum-Computing/blob/master/5Entangled/Code.png)
 
-The result should create a state Q0 = Q1 = Q2 = Q3 = Q4. This is confirmed by experiment, but result is too long to upload it here.
+The result should create a state Q0 = Q1 = Q2 = Q3 = Q4. This is confirmed by simulation, but result is too long to upload it here.
 

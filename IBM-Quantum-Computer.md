@@ -7,4 +7,5 @@ By some more complicated rules, which I did not understand yet,
 one would be able to execute the code on a real quantum computer.
 Real computer as announced will have some restrictions comparing to the simulator.
 
-[Simulator](https://github.com/sergey-tikhomirov/Quantum-Computing/wiki/Examples-of-my-code-for-the-simulator)
+[Simulator Executions](https://github.com/sergey-tikhomirov/Quantum-Computing/wiki/Examples-of-my-code-for-the-simulator)
+[Real Processor Executions](https://github.com/sergey-tikhomirov/Quantum-Computing/wiki/First-Run-on-Real-Quantum-Computer)

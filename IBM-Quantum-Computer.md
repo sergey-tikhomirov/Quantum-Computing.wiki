@@ -1,4 +1,4 @@
-IBM announced public access to a quantum computer with 5 q-bits.
+IBM announced public access to a quantum computer with 5 qbits.
 
 To use it one has to register on [http://www.research.ibm.com/quantum/](http://www.research.ibm.com/quantum/)
 

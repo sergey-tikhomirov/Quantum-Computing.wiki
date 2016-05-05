@@ -27,7 +27,7 @@ Because of this for the circuit on quantum computer there are 3 possible way of 
 
 ## Entanglement of 2 qbits.
 
-I considered the simplest code creating entangleg states.
+I considered the simplest code creating entangled states.
 
 ![](https://github.com/sergey-tikhomirov/Quantum-Computing/blob/master/RealEntangled/Entangled.png)
 
@@ -44,3 +44,24 @@ Note that states (Q0, Q2) = (0, 1) and (Q0, Q2) = (1, 0) appear with small but n
 Finally the execution on real processor gives (this result was obtained not by me, but by another user).
 
 ![](https://github.com/sergey-tikhomirov/Quantum-Computing/blob/master/RealEntangled/Cached.png)
+
+## Entanglement of 2 qbits with additional not.
+
+I considered the same code as in the previous example but additionally added not operator for the second variable.
+
+![](https://github.com/sergey-tikhomirov/Quantum-Computing/blob/master/RealEntangled/Entangled.png)
+
+I expected that not operator will change the value of both Q0, Q2, since I expected they are entangled. But in fact I got
+Q0 = !Q2. This behavior was shown by all three experiments. 
+
+Simulator with ideal conditions.
+
+![](https://github.com/sergey-tikhomirov/Quantum-Computing/blob/master/RealEntangled/EntangledNotRes1.png)
+
+Simulator with realistic conditions.
+
+![](https://github.com/sergey-tikhomirov/Quantum-Computing/blob/master/RealEntangled/EntangledNotRes2.png)
+
+Execution on real processor (made by me).
+
+![](https://github.com/sergey-tikhomirov/Quantum-Computing/blob/master/RealEntangled/EntangledNotReal.png)

@@ -4,8 +4,8 @@ To use it one has to register on [http://www.research.ibm.com/quantum/](http://w
 
 After this you will have an access to the simulator.
 By some more complicated rules, which I did not understand yet, 
-one would be able to execute the code on a real computer.
-Note that real computer will have some restrictions comparing to a real simulator.
+one would be able to execute the code on a real quantum computer.
+Real computer as announced will have some restrictions comparing to the simulator.
 
 Examples of my code for the simulator.
 * Superposition

@@ -15,11 +15,11 @@ Examples of my code for the simulator.
 ## Simple superposition
 
 The code in graphical environment 
-![](https://github.com/sergey-tikhomirov/Quantum-Computing/blob/master/Code.png)
+![](https://github.com/sergey-tikhomirov/Quantum-Computing/blob/master/Superposition/Code.png)
 
 or in text form (IBM provides only graphical editor)
 
-![](https://github.com/sergey-tikhomirov/Quantum-Computing/blob/master/Code%20text.png)
+![](https://github.com/sergey-tikhomirov/Quantum-Computing/blob/master/Superposition/Code%20text.png)
 
 This code consists of two steps
 
@@ -29,7 +29,7 @@ This code consists of two steps
 
 The result provided by the simulator is 
 
-![](https://github.com/sergey-tikhomirov/Quantum-Computing/blob/master/Result.png)
+![](https://github.com/sergey-tikhomirov/Quantum-Computing/blob/master/Superposition/Result.png)
 
 
 

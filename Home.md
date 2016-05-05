@@ -6,6 +6,6 @@ I am currently studying Quantum Computers. In this wiki I am writing down someth
 Comments and requests are welcome. 
 
 Below are several topics
-* IBM Quantum Computer
+* [IBM Quantum Computer](https://github.com/sergey-tikhomirov/Quantum-Computing/wiki/IBM-Quantum-Computer)
 
 

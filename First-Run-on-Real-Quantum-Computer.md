@@ -29,7 +29,7 @@ Because of this for the circuit on quantum computer there are 3 possible way of 
 
 I considered the simplest code creating entangled states.
 
-![](https://github.com/sergey-tikhomirov/Quantum-Computing/blob/master/RealEntangled/Entangled.png)
+![](https://github.com/sergey-tikhomirov/Quantum-Computing/blob/master/RealEntangled/EntangledNot.png)
 
 This code should create the state in which Q0 = Q2 and are 0 or 1 with probability 1/2. This is confirmed by simulator with ideal conditions.
 

@@ -64,6 +64,6 @@ Simulator with realistic conditions.
 
 Execution on real processor (made by me).
 
-![](https://github.com/sergey-tikhomirov/Quantum-Computing/blob/master/RealEntangled/EntangledNotReal.png)
+![](https://github.com/sergey-tikhomirov/Quantum-Computing/blob/master/RealEntangled/EntangledNotResReal.png)
 
 So, my understanding of the entangled notion should be revisited.

@@ -17,8 +17,9 @@ So in the end we have q0 = q1 = q2 and q0 50% =0, 50% =1.
 However this logic is confirmed by simulation.
 ![](https://github.com/sergey-tikhomirov/Quantum-Computing/blob/master/Real3qbit/Ideal3sync_Sim.png)
 
-On the real computer the same code Looks like this
-![](https://github.com/sergey-tikhomirov/Quantum-Computing/blob/master/Real3qbit/Ideal3sync_Circuit.png)
+On the real computer the same code Looks like the following.
+
+![](https://github.com/sergey-tikhomirov/Quantum-Computing/blob/master/Real3qbit/Real3sync_Circuit.png)
 
 where the part
 

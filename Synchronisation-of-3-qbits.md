@@ -4,7 +4,7 @@ Consider a code which synchronize 3 qbits.
 ![](https://github.com/sergey-tikhomirov/Quantum-Computing/blob/master/Real3qbit/Ideal3sync_Circuit.png)
 
 It works as following:
-1. H gate applyied to q0 puts it the state ((1+i) 0> + (-1+ i)1>)/sqrt(2), which corresponds 50% =0, 50% =1.
+1. H gate applied to q0 puts it the state ((1+i) 0> + (-1+ i)1>)/sqrt(2), which corresponds 50% =0, 50% =1.
 2. CNOT (written as plus) applied to q0, q1 acts as follows
    -- if q0 is 1 then q1 := Not(q1)
    -- if q0 is 0 then do nothing.

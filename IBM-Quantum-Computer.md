@@ -10,3 +10,6 @@ Real computer as announced will have some restrictions comparing to the simulato
 [Simulator Executions](https://github.com/sergey-tikhomirov/Quantum-Computing/wiki/Examples-of-my-code-for-the-simulator)
 
 [Real Processor Executions](https://github.com/sergey-tikhomirov/Quantum-Computing/wiki/First-Run-on-Real-Quantum-Computer)
+
+[Limitations of real processor](https://github.com/sergey-tikhomirov/Quantum-Computing/wiki/Limitations-of-the-real-computer)
+

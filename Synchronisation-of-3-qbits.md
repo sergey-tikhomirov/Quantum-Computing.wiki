@@ -19,8 +19,11 @@ However this logic is confirmed by simulation.
 
 On the real computer the same code Looks like this
 ![](https://github.com/sergey-tikhomirov/Quantum-Computing/blob/master/Real3qbit/Ideal3sync_Circuit.png)
+
 where the part
+
 ![](https://github.com/sergey-tikhomirov/Quantum-Computing/blob/master/Real3qbit/Swap.png)
+
 is just SWAP of q1 and q2.
 
 So instead of 4 gates we are using 17 gates. 

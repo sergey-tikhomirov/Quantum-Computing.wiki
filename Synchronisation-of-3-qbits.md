@@ -43,8 +43,11 @@ When we try to simulate or run it a real computer we get:
 ![](https://github.com/sergey-tikhomirov/Quantum-Computing/blob/master/Real3qbit/Real3sync_RealResult.png)
 
 This shows immediately several problems. 
+
 1. Significant part (35-40%) of the results is noise-induced.
+
 2. Simulator of real processor are significantly different.
+
 3. On the real processor there is a huge asymmetry between 0 and 1. This is in fact natural since, 1 corresponds to the exited state.
 
 All of this stimulates two directions for thinking

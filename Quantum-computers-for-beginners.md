@@ -12,7 +12,7 @@ Now lets us pass to quantum computers.
 
 The basics of quantum computers are quantum bits or qbits.
 
-Normal bit have two states 1 or 0 (yes or no).  
+Normal bit have two states 0 or 1 (no or yes).  
 The state of quantum bit is more involved:
 it is in state 0 with probability p and state 1 with probability q.
 I will write this state as  
@@ -38,17 +38,16 @@ Single qBit is indeed more complex object than a normal bit. But people were abl
 The same is applicable to quantum computers, they have not very high precision as well.
 However we are still excited about them because of their scaling properties, described below.
 
-Consider 3 qbit system. Totally we have 8 different states
-**|000>, |001>, |010>, |011>, |100>, |101>, |110>, |111> ** and to describe the state of 3qbits we need 8 different numbers  
+Consider 3 qbit system. Totally we have 8 different states **|000>, |001>, |010>, |011>, |100>, |101>, |110>, |111>** and to describe the state of 3qbits we need 8 different numbers  
 
-**a0|000>  **  
-**a1|001>  **  
-**a2|010>  **  
-**a3|011>  **  
-**a4|100>  **  
-**a5|101>  **  
-**a6|110>  **  
-**a7|111>**.  
+**a0|000>    
+a1|001>    
+a2|010>    
+a3|011>    
+a4|100>    
+a5|101>    
+a6|110>    
+a7|111>**.  
 
 To describe each single qbit we need 2 numbers, but for 3 qbits we need 8 numbers. Note that 8 > 2+2+2.  
 Joint state of 3 qbits is much more reach than individual state of 3 qbits.
@@ -67,8 +66,10 @@ The state of the first qbit is described by numbers (p0, q0).
 The second -- (p1, q1).
 The third -- (p2, q2).
 
-Then probability to be in the state |000> should be p0*p1*p2 and so
+Then probability to be in the state |000> should be p0*p1*p2 and so  
+
 **a0 = p0*p1*p2**.  
+
 Applying similar calculations we can get a1 = p0*p1*q2, etc..., a7 =q0*q1*q2.
 And so we described 8 numbers (a0, ... a7) by 6 numbers (p0, q0, p1, q1, p2, q2) and lost exponential scaling.
 
@@ -77,16 +78,18 @@ In general this is not correct and we can make quantum particles dependent. This
 [entangled state](https://en.wikipedia.org/wiki/Quantum_entanglement). It is one of the miracles and magic of quantum mechanics. Entanglement is the origin of [quantum teleportation](https://en.wikipedia.org/wiki/Quantum_teleportation) and in completely counter intuitive.
 
 As an example of entangled state we can consider state of 3 qbits
+
 **0.5|000>  
 0.5|111>**  
+
 It has a name [GHZ-state](https://en.wikipedia.org/wiki/Greenberger%E2%80%93Horne%E2%80%93Zeilinger_state).
 Check that it cannot be obtained by product of states of individual qbits. Despite of it mathematical simplicity it was (according to wikipedia) for the first time observed only in 1998.
 
-The problem of entangled states is that they are very unstable and can unpredictably change their state. The same problem is applicable to superposition and this is a reason, why it is so difficult to construct a real quantum computer.
+The problem of entangled states is that they are very unstable and can unpredictably change under very small interaction with the environment. The same problem is applicable to superposition and this is a reason, why it is so difficult to construct a real quantum computer.
 
 ## Measurement
 
-The problem of quantum mechanics is that even that the state of even a single qbit is described by 2 numbers there is no way to get/read/measure those numbers. It has origin in the basic laws of quantum mechanics and [Heisenberg uncertainty principle](https://en.wikipedia.org/wiki/Uncertainty_principle). The only thing which you can do is to _measure_ the state of a single qbit. 
+The problem of quantum mechanics is that even that the state of a single qbit is described by 2 numbers there is no way to get/read/measure those numbers. It has origin in the basic laws of quantum mechanics and [Heisenberg uncertainty principle](https://en.wikipedia.org/wiki/Uncertainty_principle). The only thing which you can do is to _measure_ the state of a single qbit. 
 If it was described by (p, q) then  
   with probability p it will change it state to 0, and you get 0 as the result of measurement  
   with probability q it will change it state to 1, and you get 1 as the result of measurement.

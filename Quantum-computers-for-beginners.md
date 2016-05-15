@@ -49,8 +49,7 @@ a5|101>
 a6|110>    
 a7|111>**.  
 
-To describe each single qbit we need 2 numbers, but for 3 qbits we need 8 numbers. Note that 8 > 2+2+2.  
-Joint state of 3 qbits is much more reach than individual state of 3 qbits.
+To describe each single qbit we need 2 numbers, but for 3 qbits we need 8 numbers. Note that 8 > 2+2+2. Joint state of 3 qbits is more reach than individual state of 3 qbits.
 
 On 3 qbits this difference is mild. But if we consider 10 qbits. There will be 2^10 = 1024 possible states and we will need 1024 numbers to describe the state. This is still achievable by normal computers. But if we have 1000 qbits, then the current state of the system will be described by 2^1000 numbers.
 

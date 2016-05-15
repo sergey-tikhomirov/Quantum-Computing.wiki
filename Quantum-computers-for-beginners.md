@@ -1,4 +1,4 @@
-# Basics of qBits
+# Quantum computers for beginners
 
 _Assume that you have a rabbit.    
 Let somebody gives you one more rabbit.    

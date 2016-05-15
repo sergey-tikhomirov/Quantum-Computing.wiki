@@ -102,4 +102,4 @@ In fact I do not know good analog of quantum operations in the normal world and 
 Mathematical description of quantum computers is even more involved. In the next text we will  
 * see that probabilities, describing the state are in fact complex numbers,
 * use tensor products to describe scaling laws of quantum computers,
-* and see which type of operations we are allowed to do with the states.
+* and see which type of operations we are allowed to do with those states.

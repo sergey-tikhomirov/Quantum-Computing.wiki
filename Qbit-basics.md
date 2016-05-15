@@ -36,7 +36,7 @@ https://www.youtube.com/watch?v=4ZBLSjF56S8
 Single qBit is indeed more complex object than a normal bit. But people were able to create more complex states earlier as well: we can consider level of magnetization, level of electric current etc... This will lead us to [analog computers](https://en.wikipedia.org/wiki/Analog_computer), which lost their competition to digital computers because of lack of precision.
 
 The same is applicable to quantum computers, they have not very high precision as well.
-However we are still exited about them because of their scaling properties.
+However we are still excited about them because of their scaling properties, described below.
 
 Assume that we have 3 qbits. then totally we have 8 different states
 **|000>, |001>, |010>, |011>, |100>, |101>, |110>, |111> **  

@@ -67,7 +67,7 @@ The third -- (p2, q2).
 
 Then probability to be in the state |000> should be p0*p1*p2 and so  
 
-**a0 = p0*p1*p2**.  
+**a0 = p0 p1 p2**.  
 
 Applying similar calculations we can get a1 = p0*p1*q2, etc..., a7 =q0*q1*q2.
 And so we described 8 numbers (a0, ... a7) by 6 numbers (p0, q0, p1, q1, p2, q2) and lost exponential scaling.

@@ -38,26 +38,26 @@ Single qBit is indeed more complex object than a normal bit. But people were abl
 The same is applicable to quantum computers, they have not very high precision as well.
 However we are still excited about them because of their scaling properties, described below.
 
-Assume that we have 3 qbits. then totally we have 8 different states
+Consider 3 qbit system. Totally we have 8 different states
 **|000>, |001>, |010>, |011>, |100>, |101>, |110>, |111> **  
 and to describe the state of 3qbits we need 8 different numbers
-**a0|000>  **
-**a1|001>  **
-**a2|010>  **
-**a3|011>  **
-**a4|100>  **
-**a5|101>  **
-**a6|110>  **
-**a7|111>.  **
+**a0|000>  **  
+**a1|001>  **  
+**a2|010>  **  
+**a3|011>  **  
+**a4|100>  **  
+**a5|101>  **  
+**a6|110>  **  
+**a7|111>**.  
 
-For each single qbit we need 2 numbers, but for 3 qbits we need 8 numbers. Note that 8 > 2*3.  
-Joint state of 3 qbits is much more reach than individual state of 3 qBits.
+To describe each single qbit we need 2 numbers, but for 3 qbits we need 8 numbers. Note that 8 > 2+2+2.  
+Joint state of 3 qbits is much more reach than individual state of 3 qbits.
 
 On 3 qbits this difference is mild. But if we consider 10 qbits. There will be 2^10 = 1024 possible states and we will need 1024 numbers to describe the state. This is still achievable by normal computers. But if we have 1000 qbits, then the current state of the system will be described by 2^1000 numbers.
 
 When you do some operation with quantum bits you in fact make operation on those numbers. So potentially you simultaneously do 2^1000 operations. Quantum computers are difficult, but advantage of doing so many operations in a single time is a good stimulus to work on them.
 
-This is why I am exited about quantum computers. 
+This is why I am excited about quantum computers. 
 
 ## Entangled states
 

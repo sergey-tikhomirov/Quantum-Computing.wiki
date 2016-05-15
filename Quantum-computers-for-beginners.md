@@ -6,7 +6,7 @@ So now if you count your rabbits, you have exactly 2 rabbits:
 1 + 1 = 2.  
 This is the arithmetic._  
 
-Now lets us pass to quantum computers.
+Now lets us pass to [quantum computers](https://en.wikipedia.org/wiki/Quantum_computing).
 
 ## Single qBit
 

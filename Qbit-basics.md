@@ -39,8 +39,8 @@ The same is applicable to quantum computers, they have not very high precision a
 However we are still excited about them because of their scaling properties, described below.
 
 Consider 3 qbit system. Totally we have 8 different states
-**|000>, |001>, |010>, |011>, |100>, |101>, |110>, |111> **  
-and to describe the state of 3qbits we need 8 different numbers
+**|000>, |001>, |010>, |011>, |100>, |101>, |110>, |111> ** and to describe the state of 3qbits we need 8 different numbers  
+
 **a0|000>  **  
 **a1|001>  **  
 **a2|010>  **  

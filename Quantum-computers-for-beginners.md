@@ -89,13 +89,13 @@ The problem of entangled states is that they are very unstable and can unpredict
 
 The problem of quantum mechanics is that even that the state of a single qbit is described by 2 numbers there is no way to get/read/measure those numbers. It has origin in the basic laws of quantum mechanics and [Heisenberg uncertainty principle](https://en.wikipedia.org/wiki/Uncertainty_principle). The only thing which you can do is to _measure_ the state of a single qbit. 
 If it was described by (p, q) then  
-  with probability p it will change it state to 0, and you get 0 as the result of measurement  
-  with probability q it will change it state to 1, and you get 1 as the result of measurement.
+* with probability p it will change it state to 0, and you get 0 as the result of measurement  
+* with probability q it will change it state to 1, and you get 1 as the result of measurement.
 
 This is quite difficult operation, which is necessarily not deterministic. 
 Because of this all your quantum algorithms have to follow completely different logic.
 
-In fact I do not know good analog of quantum operations in the real world and do not know how to give intuitive explanation of what is going on.
+In fact I do not know good analog of quantum operations in the normal world and do not know how to give intuitive explanation of what is going on.
 
 ## What's next
 

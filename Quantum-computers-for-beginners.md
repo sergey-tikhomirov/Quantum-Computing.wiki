@@ -81,8 +81,7 @@ As an example of entangled state we can consider state of 3 qbits
 **0.5|000>  
 0.5|111>**  
 
-It has a name [GHZ-state](https://en.wikipedia.org/wiki/Greenberger%E2%80%93Horne%E2%80%93Zeilinger_state).
-Check that it cannot be obtained by product of states of individual qbits. Despite of it mathematical simplicity it was (according to wikipedia) for the first time observed only in 1998.
+It has a name [GHZ-state](https://en.wikipedia.org/wiki/Greenberger%E2%80%93Horne%E2%80%93Zeilinger_state) and is a source for several paradoxes. It cannot be obtained by product of states of individual qbits. Despite of it mathematical simplicity it was (according to wikipedia) for the first time observed only in 1998.
 
 The problem of entangled states is that they are very unstable and can unpredictably change under very small interaction with the environment. The same problem is applicable to superposition and this is a reason, why it is so difficult to construct a real quantum computer.
 

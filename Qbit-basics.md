@@ -17,17 +17,17 @@ The state of quantum bit is more involved:
 it is in state 0 with probability p and state 1 with probability q.
 I will write this state as  
 
-**p|0>**  
+**p|0>,**  
 **q|1>**.
 
 For example if it is with probability 75% in the state 0 and with probability 25% in the state 1 then I write
 
-**0.75|0>**  
+**0.75|0>,**  
 **0.25|1>**.
 
-To describe a state of a qBit we need to provide pair of two numbers (p, q), whose sum is equal to 1.
+To describe a state of a qbit we need to provide pair of two numbers (p, q), whose sum is equal to 1.
 
-Those strange state is called [quantum superposition](https://en.wikipedia.org/wiki/Quantum_superposition) and is one of the miracles of quantum mechanics. The most famous superposition state in [Schrodinger's cat](https://en.wikipedia.org/wiki/Schr%C3%B6dinger%27s_cat).
+Those strange states are called [quantum superposition](https://en.wikipedia.org/wiki/Quantum_superposition) and is one of the miracles of quantum mechanics. The most famous superposition state is [Schrodinger's cat](https://en.wikipedia.org/wiki/Schr%C3%B6dinger%27s_cat).
 
 ## Multiple qBits
 In the description of a single qBit I almost cite Canadian Prime Minister Justin Trudeau

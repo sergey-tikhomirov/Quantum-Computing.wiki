@@ -12,7 +12,7 @@ Now lets us pass to quantum computers.
 
 The basics of quantum computers are quantum bits or qbits.
 
-In normal bit have two states 1 or 0 (yes or no).  
+Normal bit have two states 1 or 0 (yes or no).  
 The state of quantum bit is more involved:
 it is in state 0 with probability p and state 1 with probability q.
 I will write this state as  

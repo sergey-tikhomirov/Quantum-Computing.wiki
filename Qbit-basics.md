@@ -2,7 +2,7 @@
 
 _Assume that you have a rabbit.    
 Let somebody gives you one more rabbit.    
-So now if you count you rabbits, you have exactly 2 rabbits:  
+So now if you count your rabbits, you have exactly 2 rabbits:  
 1 + 1 = 2.  
 This is the arithmetic._  
 

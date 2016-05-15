@@ -8,7 +8,7 @@ This is the arithmetic._
 
 Now lets us pass to [quantum computers](https://en.wikipedia.org/wiki/Quantum_computing).
 
-## Single qBit
+## Single quantum bit
 
 The basics of quantum computers are quantum bits or qbits.
 
@@ -29,7 +29,7 @@ To describe a state of a qbit we need to provide pair of two numbers (p, q), who
 
 Those strange states are called [quantum superposition](https://en.wikipedia.org/wiki/Quantum_superposition) and is one of the miracles of quantum mechanics. The most famous superposition state is [Schrodinger's cat](https://en.wikipedia.org/wiki/Schr%C3%B6dinger%27s_cat).
 
-## Multiple qBits
+## Multiple qbits
 In the description of a single qBit I almost cite Canadian Prime Minister Justin Trudeau
 https://www.youtube.com/watch?v=4ZBLSjF56S8
 

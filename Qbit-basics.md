@@ -33,7 +33,7 @@ Those strange states are called [quantum superposition](https://en.wikipedia.org
 In the description of a single qBit I almost cite Canadian Prime Minister Justin Trudeau
 https://www.youtube.com/watch?v=4ZBLSjF56S8
 
-Single qBit is indeed more complex object than a normal bit. But people were able to create more complex states earlier as well: we can consider level of magnetization, level of electric current etc... This will lead us to analogous computers, which lost their competition to digital computers because of lack of precision.
+Single qBit is indeed more complex object than a normal bit. But people were able to create more complex states earlier as well: we can consider level of magnetization, level of electric current etc... This will lead us to [analog computers](https://en.wikipedia.org/wiki/Analog_computer), which lost their competition to digital computers because of lack of precision.
 
 The same is applicable to quantum computers, they have not very high precision as well.
 However we are still exited about them because of their scaling properties.
